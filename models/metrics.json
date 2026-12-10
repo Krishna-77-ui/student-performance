@@ -1,0 +1,474 @@
+{
+  "trained_at": "2026-12-09T07:23:00",
+  "sklearn_version": "1.9.1",
+  "scenarios": {
+    "grades": {
+      "use_grades": true,
+      "best_model": "Soft-voting ensemble (top 3)",
+      "leaderboard": [
+        {
+          "model": "Majority class (baseline)",
+          "accuracy": 0.6708860759493671,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 0.5,
+          "f1": 0.803030303030303,
+          "roc_auc": 0.5,
+          "selected": false
+        },
+        {
+          "model": "Logistic Regression",
+          "accuracy": 0.9227848101265822,
+          "accuracy_std": 0.031237880200640663,
+          "balanced_accuracy": 0.9297169811320755,
+          "f1": 0.9402241344367146,
+          "roc_auc": 0.9779390420899856,
+          "selected": false
+        },
+        {
+          "model": "Random Forest",
+          "accuracy": 0.9101265822784809,
+          "accuracy_std": 0.029659175984455655,
+          "balanced_accuracy": 0.9153846153846155,
+          "f1": 0.9306940851295271,
+          "roc_auc": 0.9752539912917271,
+          "selected": false
+        },
+        {
+          "model": "Extra Trees",
+          "accuracy": 0.8784810126582279,
+          "accuracy_std": 0.028417651038789415,
+          "balanced_accuracy": 0.8663280116110303,
+          "f1": 0.9086920257068691,
+          "roc_auc": 0.957402031930334,
+          "selected": false
+        },
+        {
+          "model": "Gradient Boosting",
+          "accuracy": 0.9088607594936707,
+          "accuracy_std": 0.020253164556962026,
+          "balanced_accuracy": 0.8977866473149492,
+          "f1": 0.9318006455570071,
+          "roc_auc": 0.9727140783744558,
+          "selected": false
+        },
+        {
+          "model": "SVM (RBF)",
+          "accuracy": 0.8911392405063291,
+          "accuracy_std": 0.019772783989637104,
+          "balanced_accuracy": 0.8738026124818579,
+          "f1": 0.9191993095558713,
+          "roc_auc": 0.9664731494920173,
+          "selected": false
+        },
+        {
+          "model": "Soft-voting ensemble (top 3)",
+          "accuracy": 0.9177215189873417,
+          "accuracy_std": 0.030616168664424882,
+          "balanced_accuracy": 0.9161465892597966,
+          "f1": 0.9375453909112412,
+          "roc_auc": 0.9791727140783746,
+          "selected": true
+        }
+      ],
+      "holdout": {
+        "accuracy": 0.8734177215189873,
+        "balanced_accuracy": 0.886066763425254,
+        "precision_pass": 0.9574468085106383,
+        "recall_pass": 0.8490566037735849,
+        "f1_pass": 0.9,
+        "recall_fail": 0.9230769230769231,
+        "roc_auc": 0.9528301886792453,
+        "mcc": 0.7390828095108525,
+        "confusion_matrix": [
+          [
+            24,
+            2
+          ],
+          [
+            8,
+            45
+          ]
+        ],
+        "roc_fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0385,
+          0.0385,
+          0.0769,
+          0.0769,
+          0.1154,
+          0.1154,
+          0.1538,
+          0.1538,
+          0.1923,
+          0.1923,
+          0.7692,
+          0.7692,
+          0.8077,
+          0.8077,
+          1.0
+        ],
+        "roc_tpr": [
+          0.0,
+          0.0189,
+          0.7925,
+          0.7925,
+          0.8302,
+          0.8302,
+          0.8868,
+          0.8868,
+          0.9057,
+          0.9057,
+          0.9434,
+          0.9434,
+          0.9623,
+          0.9623,
+          0.9811,
+          0.9811,
+          1.0,
+          1.0
+        ]
+      },
+      "importance": [
+        {
+          "feature": "G2",
+          "importance": 0.0991654571843251,
+          "std": 0.031926437122038735
+        },
+        {
+          "feature": "grade_avg",
+          "importance": 0.043541364296081284,
+          "std": 0.019084389635502463
+        },
+        {
+          "feature": "G1",
+          "importance": 0.010558780841799703,
+          "std": 0.011033044827990337
+        },
+        {
+          "feature": "age",
+          "importance": 0.00678519593613931,
+          "std": 0.002228173747147174
+        },
+        {
+          "feature": "grade_trend",
+          "importance": 0.005878084179970966,
+          "std": 0.004098057446587931
+        },
+        {
+          "feature": "goout",
+          "importance": 0.0026850507982583262,
+          "std": 0.0015749299284622995
+        },
+        {
+          "feature": "famrel",
+          "importance": 0.0023584905660376963,
+          "std": 0.003043356562241944
+        },
+        {
+          "feature": "Fjob",
+          "importance": 0.0017053701015964985,
+          "std": 0.0022516845405080098
+        },
+        {
+          "feature": "alcohol_total",
+          "importance": 0.0008345428156748657,
+          "std": 0.0011071223731779429
+        },
+        {
+          "feature": "studytime",
+          "importance": 0.0008345428156748491,
+          "std": 0.0013037187389856038
+        },
+        {
+          "feature": "health",
+          "importance": 0.0005805515239477088,
+          "std": 0.0012485232608189358
+        },
+        {
+          "feature": "activities",
+          "importance": 0.0004716981132075304,
+          "std": 0.002398894728021136
+        },
+        {
+          "feature": "romantic",
+          "importance": 0.0002902757619738405,
+          "std": 0.0006242616304095226
+        },
+        {
+          "feature": "address",
+          "importance": 0.000253991291727107,
+          "std": 0.0007355999612740813
+        },
+        {
+          "feature": "Medu",
+          "importance": 0.00021770682148039566,
+          "std": 0.0006531204644412055
+        }
+      ],
+      "n_students": 395,
+      "n_test": 79,
+      "pass_rate": 0.6708860759493671,
+      "n_features": 37
+    },
+    "early": {
+      "use_grades": false,
+      "best_model": "Soft-voting ensemble (top 3)",
+      "leaderboard": [
+        {
+          "model": "Majority class (baseline)",
+          "accuracy": 0.6708860759493671,
+          "accuracy_std": 0.0,
+          "balanced_accuracy": 0.5,
+          "f1": 0.803030303030303,
+          "roc_auc": 0.5,
+          "selected": false
+        },
+        {
+          "model": "Logistic Regression",
+          "accuracy": 0.650632911392405,
+          "accuracy_std": 0.05006005046401313,
+          "balanced_accuracy": 0.6201015965166908,
+          "f1": 0.7312462893454638,
+          "roc_auc": 0.6894049346879536,
+          "selected": false
+        },
+        {
+          "model": "Random Forest",
+          "accuracy": 0.6949367088607594,
+          "accuracy_std": 0.031237880200640673,
+          "balanced_accuracy": 0.6492017416545719,
+          "f1": 0.7741205701047104,
+          "roc_auc": 0.6977503628447025,
+          "selected": false
+        },
+        {
+          "model": "Extra Trees",
+          "accuracy": 0.7037974683544304,
+          "accuracy_std": 0.02415035952954293,
+          "balanced_accuracy": 0.6469883889695212,
+          "f1": 0.7863106711842601,
+          "roc_auc": 0.6879535558780843,
+          "selected": false
+        },
+        {
+          "model": "Gradient Boosting",
+          "accuracy": 0.7025316455696202,
+          "accuracy_std": 0.04091956930441675,
+          "balanced_accuracy": 0.6127358490566038,
+          "f1": 0.7980050524879171,
+          "roc_auc": 0.683490566037736,
+          "selected": false
+        },
+        {
+          "model": "SVM (RBF)",
+          "accuracy": 0.7012658227848101,
+          "accuracy_std": 0.026064886432878475,
+          "balanced_accuracy": 0.5804426705370102,
+          "f1": 0.8073238956728233,
+          "roc_auc": 0.6882438316400581,
+          "selected": false
+        },
+        {
+          "model": "Soft-voting ensemble (top 3)",
+          "accuracy": 0.6962025316455697,
+          "accuracy_std": 0.043112370546649126,
+          "balanced_accuracy": 0.6315312046444121,
+          "f1": 0.7831751050838449,
+          "roc_auc": 0.7021044992743105,
+          "selected": true
+        }
+      ],
+      "holdout": {
+        "accuracy": 0.6708860759493671,
+        "balanced_accuracy": 0.5979680696661829,
+        "precision_pass": 0.7288135593220338,
+        "recall_pass": 0.8113207547169812,
+        "f1_pass": 0.7678571428571429,
+        "recall_fail": 0.38461538461538464,
+        "roc_auc": 0.5986937590711175,
+        "mcc": 0.21173768072890703,
+        "confusion_matrix": [
+          [
+            10,
+            16
+          ],
+          [
+            10,
+            43
+          ]
+        ],
+        "roc_fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0385,
+          0.0385,
+          0.0769,
+          0.0769,
+          0.1154,
+          0.1154,
+          0.1538,
+          0.1538,
+          0.1923,
+          0.1923,
+          0.2692,
+          0.2692,
+          0.3462,
+          0.3462,
+          0.3846,
+          0.3846,
+          0.4231,
+          0.4231,
+          0.4615,
+          0.4615,
+          0.5,
+          0.5,
+          0.5385,
+          0.5385,
+          0.5769,
+          0.5769,
+          0.6154,
+          0.6154,
+          0.7308,
+          0.7308,
+          0.7692,
+          0.7692,
+          0.8462,
+          0.8462,
+          0.9231,
+          0.9231,
+          0.9615,
+          0.9615,
+          1.0
+        ],
+        "roc_tpr": [
+          0.0,
+          0.0189,
+          0.1132,
+          0.1132,
+          0.1509,
+          0.1509,
+          0.1887,
+          0.1887,
+          0.2075,
+          0.2075,
+          0.3019,
+          0.3019,
+          0.3208,
+          0.3208,
+          0.3396,
+          0.3396,
+          0.434,
+          0.434,
+          0.4528,
+          0.4528,
+          0.4717,
+          0.4717,
+          0.5849,
+          0.5849,
+          0.6981,
+          0.6981,
+          0.717,
+          0.717,
+          0.7736,
+          0.7736,
+          0.8491,
+          0.8491,
+          0.8868,
+          0.8868,
+          0.9057,
+          0.9057,
+          0.9623,
+          0.9623,
+          0.9811,
+          0.9811,
+          1.0,
+          1.0
+        ]
+      },
+      "importance": [
+        {
+          "feature": "goout",
+          "importance": 0.024746008708272843,
+          "std": 0.022694362597565475
+        },
+        {
+          "feature": "sex",
+          "importance": 0.021117561683599406,
+          "std": 0.012893807883803569
+        },
+        {
+          "feature": "age",
+          "importance": 0.016001451378809855,
+          "std": 0.011646071489764879
+        },
+        {
+          "feature": "schoolsup",
+          "importance": 0.01338896952104498,
+          "std": 0.018418041416281946
+        },
+        {
+          "feature": "reason",
+          "importance": 0.012554426705370086,
+          "std": 0.006607759686303738
+        },
+        {
+          "feature": "famsup",
+          "importance": 0.008164005805515207,
+          "std": 0.008967110563321765
+        },
+        {
+          "feature": "Medu",
+          "importance": 0.006712626995645871,
+          "std": 0.003612993215392073
+        },
+        {
+          "feature": "paid",
+          "importance": 0.0035195936139331974,
+          "std": 0.0020432377685487644
+        },
+        {
+          "feature": "health",
+          "importance": 0.0031930333817125787,
+          "std": 0.011776309146268663
+        },
+        {
+          "feature": "traveltime",
+          "importance": 0.002685050798258359,
+          "std": 0.0031806396227592286
+        },
+        {
+          "feature": "parent_edu",
+          "importance": 0.0025036284470246637,
+          "std": 0.003931301373231305
+        },
+        {
+          "feature": "romantic",
+          "importance": 0.0018505079825834215,
+          "std": 0.0042032078177738534
+        },
+        {
+          "feature": "nursery",
+          "importance": 0.0011248185776487562,
+          "std": 0.006248834733311011
+        },
+        {
+          "feature": "famrel",
+          "importance": 0.001052249637155267,
+          "std": 0.004705663546736847
+        },
+        {
+          "feature": "studytime",
+          "importance": 0.0007619738751813765,
+          "std": 0.005937696078000821
+        }
+      ],
+      "n_students": 395,
+      "n_test": 79,
+      "pass_rate": 0.6708860759493671,
+      "n_features": 33
+    }
+  }
+}
